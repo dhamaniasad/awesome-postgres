@@ -191,6 +191,7 @@
 * [pgcat](https://github.com/kingluo/pgcat) - Enhanced PostgreSQL logical replication
 * [pgmnemo](https://github.com/pgmnemo/pgmnemo) - Memory for AI coding agents as an extension: hybrid HNSW+BM25 recall, write-time provenance gates, and an outcome loop measured against a no-memory control (dataset published in-repo).
 * [pg\_barcode](https://github.com/btouchard/pg_barcode/) - PostgreSQL SVG QRcode & Datamatrix generator.
+* [pg\_bio](https://github.com/jonatas/pg_bio) - bioinformatics and 3D structural biology primitives inside PostgreSQL: sequence alignment, 3D Z-order spatial indexing for PDB/mmCIF protein structures, ESM vector embeddings, Foldseek 3Di structural homology, and Runge-Kutta (RK4) bioprocess kinetics in Rust (`pgrx`).
 * [pg\_partman](https://github.com/pgpartman/pg_partman) - Partition management extension for PostgreSQL.
 * [pg\_paxos](https://github.com/citusdata/pg_paxos/) - Basic implementation of Paxos and Paxos-based table replication for a cluster of PostgreSQL nodes.
 * [pg\_shard](https://github.com/citusdata/pg_shard) - Extension to scale out real-time reads and writes.
