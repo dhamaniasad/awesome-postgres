@@ -163,6 +163,7 @@
 * [Pome](https://github.com/rach/pome) - Pome stands for PostgreSQL Metrics. Pome is a PostgreSQL Metrics Dashboard to keep track of the health of your database.
 * [pgmetrics](https://pgmetrics.io/) - pgmetrics is an open-source, zero-dependency, single-binary tool that can collect a lot of information and statistics from a running PostgreSQL server and display it in easy-to-read text format or export it as JSON and CSV for scripting.
 * [pg\_view](https://github.com/zalando/pg_view) - Open-source command-line tool that shows global system stats, per-partition information, memory stats and other information.
+* [cloud-data-status-mcp](https://www.mcpstamp.com/free-servers/cloud-data-status-mcp/) - Open-source MCP server for checking live status and outage feeds across managed cloud database services.
 * [pgwatch](https://github.com/cybertec-postgresql/pgwatch) - PostgreSQL metrics monitoring and dashboards.
 * [pgwd](https://github.com/hrodrig/pgwd) - monitors PostgreSQL connection usage and stale sessions, with threshold alerts, Prometheus metrics, and multiple notification backends.
 * [pgbench](https://www.postgresql.org/docs/devel/static/pgbench.html) - Run a benchmark test on PostgreSQL.
