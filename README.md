@@ -172,7 +172,7 @@
 * [pg_ash](https://github.com/NikolayS/pg_ash) - Active Session History for PostgreSQL. Samples pg_stat_activity once per second via pg_cron, stores encoded snapshots, and provides 32 SQL functions for wait event analysis. Pure SQL, no extensions, works on managed providers (RDS, Cloud SQL, Supabase, etc.).
 * [pg_exporter](https://github.com/Vonng/pg_exporter) - Fully customizable Prometheus exporter for PostgreSQL & Pgbouncer with fine-grained execution control.
 * [postgres_exporter](https://github.com/wrouesnel/postgres_exporter) - Prometheus exporter for PostgreSQL server metrics.
-* [PostgresAI](https://github.com/postgres-ai/postgresai) - Open-source (Apache 2.0) PostgreSQL observability with Active Session History (ASH), wait-event analysis, daily checkups, and an MCP server + CLI for humans and AI agents.
+* [PostgresAI](https://github.com/postgres-ai/postgresai) - Open-source (Apache 2.0) PostgreSQL observability (ASH wait-event analysis, Parquet/DuckDB SQL telemetry, daily checkups), MCP server + CLI, and PostgreSQL 17-19 AI agent skills (`npx pgai skills`).
 * [StatsMgr](https://codeberg.org/data-bene/statsmgr) - An open-source PostgreSQL extension designed for efficient and organized advanced statistics management.
 * [pgvitals](https://github.com/pgvitals/pgvitals) - collection of 40 read-only diagnostic queries for spotting common performance problems (slow queries, bloat, vacuum lag, lock contention, replication lag, wraparound risk) using only the standard system catalog with no extensions required, plus an optional CLI that aggregates them into a 0-100 health score.
 
