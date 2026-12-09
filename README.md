@@ -225,6 +225,7 @@
 * [dbos](https://www.dbos.dev/) - Durable workflows in Typescript and Python
 * [Graphile Worker](https://worker.graphile.org) - A high performance job queue for PostgreSQL, written in Node.js
 * [@andyrmitchell/pg-queue](https://www.npmjs.com/package/@andyrmitchell/pg-queue) - The 'No Maintenance' Postgres Queue for Node.js
+* [@openlup/outbox](https://github.com/openlup/openlup/tree/main/packages/outbox) - Transactional outbox for Node.js: enqueue events in the same transaction as your writes, dispatch them at least once, and run lease-bound scheduled jobs.
 
 ### Optimization
 * [EverSQL](https://www.eversql.com/) - Automated query optimization tool, monitoring and analysis tool, indexing recommendation tool. (Commercial Software)
