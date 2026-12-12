@@ -149,6 +149,7 @@
 
 ### Security
 * [Acra](https://github.com/cossacklabs/acra) - SQL database security suite: proxy for data protection with transparent "on the fly" data encryption, SQL firewall (SQL injections prevention), intrusion detection system.
+* [Dexmond Gate Action (RLSGuard)](https://github.com/Dexmond-Technologies/dexmond-gate-action) - MIT-licensed deterministic static analyzer and GitHub Action for PostgreSQL/Supabase Row-Level Security (RLS) migrations with cross-migration state tracking and automatic SQL fix-diff generation.
 * [pgrls](https://github.com/pgrls/pgrls) - static analyzer for row-level security policies; 36 rules across security, performance, and hygiene with 10 mechanically auto-fixable; includes a semantic policy-diff command for CI gating.
 
 ### Monitoring
