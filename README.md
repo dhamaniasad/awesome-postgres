@@ -212,7 +212,7 @@
 * [PostgresML](https://postgresml.org/) - Machine learning and AI inside your database, including vectors, LLMs, and classic ML. Train, predict and manage the entire lifecycle of machine learning models using only SQL.
 * [ParadeDB](https://github.com/paradedb/paradedb) -  Postgres for Search and Analytics
 * [PostgreSQL Anonymizer](https://postgresql-anonymizer.readthedocs.io/en/stable/) - An extension to mask or replace personally identifiable information (PII) or commercially sensitive data from a Postgres database, through PG Security Labels.
-* - [pggql](https://github.com/rioriost/pggql) - Native ISO/IEC 39075:2024 (GQL) property graph database engine for PostgreSQL 18 & 19 with dedicated Node/Edge Table AMs, bidirectional BFS, Row-Level Security, and Lean 4 formal verification.
+* [pggql](https://github.com/rioriost/pggql) - Native ISO/IEC 39075:2024 (GQL) property graph database engine for PostgreSQL 18 & 19 with dedicated Node/Edge Table AMs, bidirectional BFS, Row-Level Security, and Lean 4 formal verification.
 
 ### Platforms
 * [Atlas4D](https://github.com/crisbez/atlas4d-base) - Open-source 4D spatiotemporal platform combining PostGIS, TimescaleDB, pgvector, and H3 for unified geospatial and time-series intelligence.
