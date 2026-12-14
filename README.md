@@ -302,6 +302,7 @@ for `EXPLAIN`, that also provides performance tips (Commercial Software).
 * [RegreSQL](https://github.com/dimitri/regresql) - Tool to build, maintain and execute a regression testing suite for SQL queries.
 * [diesel-guard](https://github.com/ayarotsky/diesel-guard) - Linter for dangerous Postgres migration patterns in Diesel and SQLx.
 * [Syncle](https://syncle.dev) - Web interface for syncing rows between Postgres and MySQL, SQLite, MongoDB or Redis, by backfill, polling, or logical replication.
+* [QuorumProof Database End of Life Dates](https://quorumproof.com/tools/database-end-of-support-dates/) - open reference table and downloadable JSON tracking 2026-2027 end-of-support deadlines for PostgreSQL, AWS RDS PostgreSQL, SQL Server, MySQL, and Oracle without signup.
 
 ### Language bindings
 * Common Lisp: [Postmodern](https://github.com/marijnh/Postmodern)
