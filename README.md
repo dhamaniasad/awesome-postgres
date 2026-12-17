@@ -244,6 +244,7 @@ for `EXPLAIN`, that also provides performance tips (Commercial Software).
 * [pgassistant](https://github.com/beh74/pgassistant-community) - A PostgreSQL tool for developers to help understand, optimize database with LLM and pgTune integration.  
 
 ### Utilities
+* [AHEADDB](https://github.com/nazeeh111/AHEADDB) - Adds prediction columns to PostgreSQL tables with snapshot-based refresh jobs and staleness checks.
 * [apgdiff](https://www.apgdiff.com/) - Compares two database dump files and creates output with DDL statements that can be used to update old database schema to new one.
 * [bemi](https://github.com/BemiHQ/bemi) - Automatic data change tracking for PostgreSQL
 * [ERAlchemy](https://github.com/Alexis-benoist/eralchemy) - ERAlchemy generates Entity Relation (ER) diagram from databases.
