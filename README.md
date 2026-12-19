@@ -302,6 +302,7 @@ for `EXPLAIN`, that also provides performance tips (Commercial Software).
 * [RegreSQL](https://github.com/dimitri/regresql) - Tool to build, maintain and execute a regression testing suite for SQL queries.
 * [diesel-guard](https://github.com/ayarotsky/diesel-guard) - Linter for dangerous Postgres migration patterns in Diesel and SQLx.
 * [Syncle](https://syncle.dev) - Web interface for syncing rows between Postgres and MySQL, SQLite, MongoDB or Redis, by backfill, polling, or logical replication.
+* [schemagate](https://github.com/ashishsinha1602/schemagate) - Picks the few tables a question needs from a large Postgres schema, so text-to-SQL prompts stay small, with role-based table and column access rules. Python library, MCP server and CLI.
 
 ### Language bindings
 * Common Lisp: [Postmodern](https://github.com/marijnh/Postmodern)
