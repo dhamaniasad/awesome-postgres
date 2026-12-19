@@ -377,6 +377,7 @@ for `EXPLAIN`, that also provides performance tips (Commercial Software).
 * [pg-utils](https://github.com/dataegret/pg-utils) - Useful DBA tools by Data Egret
 * [pagila](https://github.com/xzilla/pagila) - Pagila, Postgres Sample Database
 * [SQL Syntax Cheat Sheet](https://github.com/mergisi/sql-syntax-cheat-sheet) - Comprehensive SQL syntax reference covering window functions, CTEs, and PostgreSQL-specific syntax (UPSERT, JSON queries, array operations).
+* [PostgreSQL Deep Dive, chapter 1](https://itplaybook.org/courses/postgresql-deep-dive/chapter001/index.html) - Free first chapter of a text course with audio narration on how PostgreSQL works inside: the process model, clusters and schemas, psql and the catalog. Later chapters (MVCC, vacuum, the planner, WAL, replication) need a membership.
 
 ### Blogs
 * [Planet PostgreSQL](https://planet.postgresql.org/) - Blog aggregation service for PostgreSQL.
