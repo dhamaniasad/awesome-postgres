@@ -228,6 +228,7 @@
 
 ### Optimization
 * [EverSQL](https://www.eversql.com/) - Automated query optimization tool, monitoring and analysis tool, indexing recommendation tool. (Commercial Software)
+* [ExplainLab](https://explainlab.dovafy.com/analyzer) - Client-side PostgreSQL EXPLAIN (ANALYZE, BUFFERS) text/JSON visualizer, before/after PR diff generator, and browser-native PostgreSQL 17 (PGlite) tuning labs (Commercial Software).
 * [PEV2](https://github.com/dalibo/pev2) - Online Postgres Explain Visualizer.
 * [pg_flame](https://github.com/mgartner/pg_flame) - A flamegraph generator for query plans.
 * [PgHero](https://github.com/ankane/pghero) - PostgreSQL insights made easy.
