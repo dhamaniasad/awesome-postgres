@@ -404,6 +404,7 @@ for `EXPLAIN`, that also provides performance tips (Commercial Software).
 * [Wiki](https://wiki.postgresql.org/wiki/Main_Page) - user documentation, how-tos, and tips 'n' tricks
 * [pgPedia](https://pgpedia.info/) - An encyclopedia of things related to postgreSQL.
 * [create_pg_super_document](https://ryogrid.github.io/create_pg_super_document/index.html) - A project that aim to generate documentation for all symbols in the PostgreSQL codebase using AI agents
+* [PostgreSQL Support Dates](https://versiondude.net/support/postgresql) - Which PostgreSQL major versions are still supported, with end-of-life dates and the latest minor release of each.
 
 ### Newsletters
 
