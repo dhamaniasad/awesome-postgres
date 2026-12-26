@@ -278,6 +278,7 @@ for `EXPLAIN`, that also provides performance tips (Commercial Software).
 * [pg-spot-operator](https://github.com/pg-spot-ops/pg-spot-operator) - A daemon to run stateful Postgres on cheap AWS Spot VMs
 * [pgsync](https://github.com/ankane/pgsync) - Tool to sync PostgreSQL data to your local machine.
 * [PGXN client](https://github.com/pgxn/pgxnclient) - Command line tool to interact with the PostgreSQL Extension Network
+* [PostgreSQL Dump Viewer](https://streams.dbconvert.com/postgresql-dump-viewer) - Free online pg_dump viewer: open a PostgreSQL dump, browse its tables and take out the rows you need, without restoring a server.
 * [postgresql-metrics](https://github.com/spotify/postgresql-metrics) - Tool that extracts and provides metrics for your PostgreSQL database.
 * [PostgREST](https://github.com/PostgREST/postgrest) - Serves a fully RESTful API from any existing PostgreSQL database.
 * [pREST](https://github.com/prest/prest) - Serve a RESTful API from any PostgreSQL database (Golang)
