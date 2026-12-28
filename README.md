@@ -150,7 +150,7 @@
 ### Security
 * [Acra](https://github.com/cossacklabs/acra) - SQL database security suite: proxy for data protection with transparent "on the fly" data encryption, SQL firewall (SQL injections prevention), intrusion detection system.
 * [Hadj Studio Sovereign PostgreSQL 16 RLS & WORM Audit Suite](https://hadjsaidaissa8-ctrl.github.io/hadj-studio-automation-kit/) - Self-hosted PostgreSQL 16 WORM hash-chained audit logs, FORCE RLS ethical-wall isolation (Sentinel Quant SEC 17a-4/MiFID II/DORA & Redoubt M&A OS), plus a free Supabase RLS security policy auditor on Apify (`https://apify.com/hadj_studio/supabase-rls-security-auditor`). (Commercial Software).
-* * [pgrls](https://github.com/pgrls/pgrls) - static analyzer for row-level security policies; 36 rules across security, performance, and hygiene with 10 mechanically auto-fixable; includes a semantic policy-diff command for CI gating.
+* [pgrls](https://github.com/pgrls/pgrls) - static analyzer for row-level security policies; 36 rules across security, performance, and hygiene with 10 mechanically auto-fixable; includes a semantic policy-diff command for CI gating.
 
 ### Monitoring
 * [check\_pgactivity](https://github.com/OPMDG/check_pgactivity) - check\_pgactivity is designed to monitor PostgreSQL clusters from Nagios. It offers many options to measure and monitor useful performance metrics.
