@@ -262,7 +262,7 @@ for `EXPLAIN`, that also provides performance tips (Commercial Software).
 * [pganalyze](https://pganalyze.com) - PostgreSQL Performance Monitoring (Commercial Software).
 * [pgbadger](https://github.com/darold/pgbadger) - Fast PostgreSQL Log Analyzer.
 * [PgBouncer](http://www.pgbouncer.org/) - Lightweight connection pooler for PostgreSQL.
-* [HeliosProxy](https://github.com/HeliosDatabase/HeliosDB-Proxy) - PostgreSQL wire-protocol proxy written in Rust that combines connection pooling (session, transaction, statement), read/write splitting and Transaction Replay to keep client sessions alive across primary failovers; works with HA managers such as Patroni.
+* [HeliosProxy](https://github.com/HeliosDatabase/HeliosDB-Proxy) - Apache-2.0 Rust PostgreSQL wire-protocol proxy combining connection pooling (session, transaction, statement), read/write splitting, failover-safe Transaction Replay, causal LSN reads, and 1-hop sharding.
 * [pgCenter](https://github.com/lesovsky/pgcenter) - Provides convenient interface to various statistics, management task, reloading services, viewing log files and canceling or terminating database backends.
 * [pg_chameleon](https://github.com/the4thdoctor/pg_chameleon) - Real time replica from MySQL to PostgreSQL with optional type override migration and migration capabilities.
 * [pgclimb](https://github.com/lukasmartinelli/pgclimb) - Export data from PostgreSQL into different data formats.
